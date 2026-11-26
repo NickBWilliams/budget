@@ -488,7 +488,7 @@
                 <span id="sandbox-icon">▶</span> <span class="tab-label" style="font-weight:800;">Sandbox</span>
             </button>
             
-            <div class="gear-container" id="gear-wrapper">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><button type="button" class="primary" id="manual-save-budget" style="background:#3975bd;color:white;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer">Save Budget</button><span id="manual-save-status" role="status" style="font-size:.8rem;color:var(--text-sub)"></span></div><div class="gear-container" id="gear-wrapper">
                 <button class="gear-btn glass-panel" onclick="toggleSettings()">⚙️</button>
                 <div id="settings-menu" class="settings-dropdown glass-panel">
                     <button class="btn" onclick="exportBudgetBackup(); toggleSettings();">Save backup</button>
@@ -498,7 +498,7 @@
         </div>
     </div>
 
-<div class="planner-toolbar"><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><button type="button" class="primary" id="manual-save-budget" style="background:#3975bd;color:white;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer">Save Budget</button><span id="manual-save-status" role="status" style="font-size:.8rem;color:var(--text-sub)"></span></div><nav class="scope" aria-label="Budget view"><button data-view="nick" aria-pressed="true">Nick</button><button data-view="kiana" aria-pressed="false">Kiana</button><button data-view="household" aria-pressed="false">Combined</button></nav>
+<div class="planner-toolbar"><nav class="scope" aria-label="Budget view"><button data-view="nick" aria-pressed="true">Nick</button><button data-view="kiana" aria-pressed="false">Kiana</button><button data-view="household" aria-pressed="false">Combined</button></nav>
 
 <div class="month-picker"><label for="budget-month">Planning month</label><input type="month" id="budget-month" min="2000-01" max="2100-12"></div></div>
 <nav class="header-controls" aria-label="Planner tabs">
