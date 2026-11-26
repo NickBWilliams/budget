@@ -498,7 +498,7 @@
         </div>
     </div>
 
-<div class="planner-toolbar"><nav class="scope" aria-label="Budget view"><button data-view="nick" aria-pressed="true">Nick</button><button data-view="kiana" aria-pressed="false">Kiana</button><button data-view="household" aria-pressed="false">Combined</button></nav>
+<div class="planner-toolbar"><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><button type="button" class="primary" id="manual-save-budget" style="background:#3975bd;color:white;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer">Save Budget</button><span id="manual-save-status" role="status" style="font-size:.8rem;color:var(--text-sub)"></span></div><nav class="scope" aria-label="Budget view"><button data-view="nick" aria-pressed="true">Nick</button><button data-view="kiana" aria-pressed="false">Kiana</button><button data-view="household" aria-pressed="false">Combined</button></nav>
 
 <div class="month-picker"><label for="budget-month">Planning month</label><input type="month" id="budget-month" min="2000-01" max="2100-12"></div></div>
 <nav class="header-controls" aria-label="Planner tabs">
@@ -1913,7 +1913,7 @@ const SEED={bills:[
 
     runEngine();
 </script>
-</body>
+<script>(()=>{const b=document.getElementById('manual-save-budget'),status=document.getElementById('manual-save-status');b.addEventListener('click',()=>{if(isSandbox){status.textContent='Sandbox changes are not saved.';return}try{saveData();status.textContent='Saved on this device at '+new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'});b.textContent='✓ Saved';setTimeout(()=>{b.textContent='Save Budget'},2200)}catch(e){status.textContent='Save failed. Check browser storage settings.'}})})();</script></body>
 </html>
 
 
